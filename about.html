@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Box Pitch</title>
+
+<style>
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f5f7fa;
+animation:fadePage 1s ease;
+}
+
+
+
+@keyframes fadePage{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#0b1c2c;
+padding:15px 40px;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo h2{
+color:#00ff9d;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#00ff9d;
+}
+
+.book-btn a{
+background:#00ff9d;
+color:black;
+padding:10px 18px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.book-btn a:hover{
+background:white;
+}
+
+
+
+.about-section{
+padding:80px 10%;
+}
+
+.about-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#0b1c2c;
+animation:slideDown 1s ease;
+}
+
+@keyframes slideDown{
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.about-container{
+display:flex;
+gap:50px;
+flex-wrap:wrap;
+align-items:center;
+}
+
+.about-text{
+flex:1;
+min-width:300px;
+animation:slideLeft 1.2s ease;
+}
+
+.about-text p{
+margin-bottom:20px;
+line-height:1.7;
+color:#444;
+}
+
+@keyframes slideLeft{
+from{
+opacity:0;
+transform:translateX(-40px);
+}
+to{
+opacity:1;
+transform:translateX(0);
+}
+}
+
+.about-images{
+flex:1;
+min-width:300px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+animation:slideRight 1.2s ease;
+}
+
+.about-images img{
+width:100%;
+border-radius:10px;
+height:200px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.about-images img:hover{
+transform:scale(1.08);
+}
+
+@keyframes slideRight{
+from{
+opacity:0;
+transform:translateX(40px);
+}
+to{
+opacity:1;
+transform:translateX(0);
+}
+}
+
+
+.mission{
+margin-top:60px;
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+animation:fadeMission 1.5s ease;
+}
+
+@keyframes fadeMission{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.mission h2{
+margin-bottom:20px;
+color:#0b1c2c;
+}
+
+.mission p{
+margin-bottom:15px;
+line-height:1.7;
+color:#444;
+}
+
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:60px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+<div class="logo">
+<h2>Box Pitch</h2>
+</div>
+
+<nav>
+<ul class="nav-links">
+<li><a href="buss.html#home">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="buss.html#pricing">Pricing</a></li>
+<li><a href="buss.html#slots">Time Slots</a></li>
+<li><a href="buss.html#gallery">Gallery</a></li>
+<li><a href="buss.html#facilities">Facilities</a></li>
+<li><a href="buss.html#events">Events</a></li>
+<li><a href="buss.html#testimonials">Reviews</a></li>
+<li><a href="buss.html#contact-booking">Location</a></li>
+<li><a href="buss.html#contact-booking">Contact</a></li>
+</ul>
+</nav>
+
+<div class="book-btn">
+<a href="buss.html#contact-booking">Book Now</a>
+</div>
+</header>
+
+<section class="about-section">
+
+<h2 class="about-title">Who We Are</h2>
+
+<div class="about-container">
+
+<div class="about-text">
+
+<p>
+Box Pitch is a modern box cricket facility created for cricket lovers who want a professional and exciting playing experience.
+</p>
+
+<p>
+Our turf is designed with high-quality artificial grass that provides excellent bounce and safe gameplay for both beginners and experienced players.
+</p>
+
+<p>
+We built this arena with the goal of bringing people together through cricket.
+</p>
+
+<p>
+Whether you want to play with friends, practice with your team, or organize a tournament, Box Pitch provides the perfect environment.
+</p>
+
+</div>
+
+<div class="about-images">
+
+<img src="box-cricket-ground.jpg">
+<img src="box-cricket2.jpg">
+<img src="box-cricket3.avif">
+<img src="converted_image-19.webp">
+
+</div>
+
+</div>
+
+<div class="mission">
+
+<h2>Our Mission</h2>
+
+<p>
+Our mission is to provide a high-quality cricket environment where players of all skill levels can enjoy the game.
+</p>
+
+<p>
+We believe cricket is more than a sport — it builds friendships and creates memories.
+</p>
+
+<p>
+With affordable pricing and professional facilities we aim to give the best box cricket experience.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Box Pitch | Designed and Developed by Bhairava</p>
+</footer>
+
+</body>
+</html>
